@@ -405,6 +405,7 @@ ikonthailand.com##.amgdprjs-bar-template
 mea.or.th##.formPdpa
 centralparkbangkok.com##.cookies-popup
 srtet.co.th##.consent--banner
+thaimart.com##div[aria-label="การแจ้งเตือนการใช้คุกกี้"]
 
 ! =============== ANNOYANCES ===============
 ! Auto expand article

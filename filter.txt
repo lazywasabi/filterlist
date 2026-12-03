@@ -16,6 +16,7 @@
 ||nocnoc.com/buyer-interaction^
 ||today.line.me/webapi/logging^
 ||app.adtechthai.com^$third-party,script
+||analytic.ch7.com^
 /va/script.js^$first-party,script
 
 ! =============== ADS ==================
@@ -340,7 +341,7 @@ www.siphhospital.com###cookit
 www.samitivejhospitals.com##.cookie-consent-section
 www.beartai.com,workpointtoday.com##.dpdpa--popup
 siamrath.co.th###block-block-44
-airportthai.co.th###cc-main
+airportthai.co.th,ch7.com,aipass.go.th###cc-main
 mthai.com,monohoro.com,seeme.me,mono29.com,campus-star.com##.pdpa_cookies
 hungryhub.com##.pdpa-container
 www.best-inc.co.th##.bex93-cookie-tip
